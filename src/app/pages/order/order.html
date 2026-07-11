@@ -53,6 +53,7 @@
 
         <div class="main-speed">
             <div class="main-block-title">Скорость доставки</div>
+             <div class="main-speeds">
 
             @for (speed of speeds; track speed.value) {
             <div class="main-speed-card" [class.is-active]="routeForm.value.speed === speed.value"
@@ -119,5 +120,5 @@
 
 
 
-
+</div>
 </aside>
